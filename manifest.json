@@ -1,0 +1,19 @@
+{
+  "name": "SMART TOOLS X PRO",
+  "short_name": "SMART TOOLS X",
+  "description": "SMART TOOLS X V3.4 — A private, local-first utility workspace with 40+ real tools, backup and personalization.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c17",
+  "theme_color": "#080c17",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

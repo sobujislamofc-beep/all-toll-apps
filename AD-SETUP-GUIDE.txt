@@ -1,0 +1,5 @@
+SMART TOOLS X — AD SETUP GUIDE
+==============================
+Ads are OFF by default (ad-config.js -> enabled: false).
+- For Web Ads: Configure an official HTTPS provider script in ad-config.js.
+- For Android APK (AdMob): Integrate the Google Mobile Ads SDK inside the native Android project.
